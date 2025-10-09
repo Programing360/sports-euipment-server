@@ -7,8 +7,11 @@ const port = process.env.PORT || 3000;
 
 app.use(
   cors({
-    origin: ["https://sports-equipment-project.web.app"], // frontend domain
-    methods: ["GET", "POST", "PUT", "DELETE"],
+    origin: [
+      "http://localhost:5173", // local dev
+      "https://sports-equipment-project.web.app", // deployed frontend
+    ],
+    methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
     credentials: true,
   })
 );
